@@ -1,4 +1,4 @@
-Welcome to the WinClean wiki!
+# Welcome to the WinClean wiki!
 
 The wiki is currently nothing special. It will grow bigger soon!
 
